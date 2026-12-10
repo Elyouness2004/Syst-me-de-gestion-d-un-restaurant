@@ -1,0 +1,35 @@
+/* Le menu raffiné de l'aperçu, appliqué au design principal. */
+.app-shell{grid-template-columns:264px minmax(0,1fr)}
+.sidebar{width:264px;background:#163b2e;box-shadow:0 18px 45px rgba(17,47,31,.14)}
+.brand{padding-bottom:30px}.brand strong{font-size:16px;letter-spacing:-.025em}.brand small{font-size:11px}
+.restaurant-mark{display:grid;place-items:center;flex:none;width:46px;height:46px;background:#e9ba67;color:#183b2c;border-radius:14px}
+.restaurant-mark svg{width:36px;height:36px;display:block}
+.nav-label{font-size:10px;letter-spacing:.15em;color:#a8c9b5;margin-bottom:8px}
+.nav-link{min-height:44px;padding:8px 12px;border-radius:13px;margin:2px 0;transition:background-color .25s ease,color .25s ease,box-shadow .25s ease}
+.nav-link:hover,.nav-link.active{background:#28513d;color:#fff}
+.nav-link.active{box-shadow:inset 3px 0 0 #e9ba67}
+.nav-icon{width:27px;height:27px;flex:none;border:1px solid currentColor;border-radius:9px;background:transparent}
+.profile-link{min-height:52px}.profile-link:hover,.profile-link.active{background:#28513d}
+.sidebar-toggle{display:inline-grid;place-items:center}
+.app-shell.sidebar-collapsed{grid-template-columns:84px minmax(0,1fr)}
+.sidebar-collapsed .sidebar{width:84px;align-items:center;padding-left:12px;padding-right:12px}
+.sidebar-collapsed .brand{padding:0 0 26px}
+.sidebar-collapsed .brand>span:last-child,.sidebar-collapsed .nav-label,.sidebar-collapsed .user-chip>span:not(.avatar),.sidebar-collapsed .logout{display:none}
+.sidebar-collapsed .sidebar nav{width:100%}
+.sidebar-collapsed .nav-link{justify-content:center;padding:8px;font-size:0}
+.sidebar-collapsed .nav-icon{font-size:12px}
+.sidebar-collapsed .sidebar-foot{width:100%}
+.sidebar-collapsed .user-chip{justify-content:center}
+.sidebar-collapsed .main{grid-column:2}
+[data-theme="dark"] .sidebar{background:#0d2419;box-shadow:0 18px 45px rgba(0,0,0,.25)}
+[data-theme="dark"] .nav-link:hover,[data-theme="dark"] .nav-link.active,[data-theme="dark"] .profile-link:hover,[data-theme="dark"] .profile-link.active{background:#274735}
+[data-theme="dark"] .restaurant-mark{background:#e9ba67;color:#183b2c}
+@media(max-width:780px){.app-shell,.app-shell.sidebar-collapsed{display:block}.sidebar,.sidebar-collapsed .sidebar{width:264px;align-items:stretch;transform:translateX(-100%);transition:transform .25s ease}.sidebar.open,.sidebar-collapsed .sidebar.open{transform:translateX(0)}.sidebar-collapsed .brand>span:last-child,.sidebar-collapsed .nav-label,.sidebar-collapsed .user-chip>span:not(.avatar),.sidebar-collapsed .logout{display:block}.sidebar-collapsed .nav-link{justify-content:flex-start;padding:8px 12px;font-size:inherit}.sidebar-collapsed .user-chip{justify-content:flex-start}.sidebar-collapsed .sidebar nav{width:auto}.sidebar-toggle{display:none}}
+@media(prefers-reduced-motion:reduce){.nav-link,.sidebar,.sidebar-collapsed .sidebar{transition:none}}
+
+
+.nav-icon svg {
+    width: 19px;
+    height: 19px;
+    stroke-width: 1.8;
+}
